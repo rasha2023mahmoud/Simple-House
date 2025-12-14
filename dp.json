@@ -1,0 +1,90 @@
+{
+    "items":[
+        {
+            "id": 1,
+            "img" : "/Images/typeOne.jpg",
+            "name": "Fusce dictum finibus",
+            "description" :"Nam in suscipit nisi, sit amet consectetur metus. Ut sit amet tellus accumsan",
+            "price" : "$45 / $55"
+        },
+        {
+            "id": 2,
+            "img" : "/Images/typeTwo.jpg",
+            "name": "Aliquam sagittis",
+            "description" :"Nam in suscipit nisi, sit amet consectetur metus. Ut sit amet tellus accumsan",
+            "price" : "$65 / $70"
+        },
+        {
+            "id": 3,
+            "img" : "/Images/typeThree.jpg",
+            "name": "Sed varius turpis",
+            "description" :"Nam in suscipit nisi, sit amet consectetur metus. Ut sit amet tellus accumsan",
+            "price" : "$30.50"
+        },
+        {
+            "id": 4,
+            "img" : "/Images/typeFour.jpg",
+            "name": "Aliquam sagittis",
+            "description" :"Nam in suscipit nisi, sit amet consectetur metus. Ut sit amet tellus accumsan",
+            "price" : "$25.50"
+        },
+        {
+            "id": 5,
+            "img" : "/Images/typeFive.jpg",
+            "name": "Maecenas eget justo",
+            "description" :"Nam in suscipit nisi, sit amet consectetur metus. Ut sit amet tellus accumsan",
+            "price" : "$80.25"
+        },
+        {
+            "id": 6,
+            "img" : "/Images/typeSix.jpg",
+            "name": "Quisque et felis eros",
+            "description" :"Nam in suscipit nisi, sit amet consectetur metus. Ut sit amet tellus accumsan",
+            "price" : "$20 / $40 / $60"
+        },
+        {
+            "id": 7,
+            "img" : "/Images/typeSeven.jpg",
+            "name": "Sed ultricies dui",
+            "description" :"Nam in suscipit nisi, sit amet consectetur metus. Ut sit amet tellus accumsan",
+            "price" : "$94"
+        },
+        {
+            "id": 8,
+            "img" : "/Images/typeEight.jpg",
+            "name": "Donec porta consequat",
+            "description" :"Nam in suscipit nisi, sit amet consectetur metus. Ut sit amet tellus accumsan",
+            "price" : "$15"
+        }
+    ],
+    "admins" : [
+        {
+            "id" : 1,
+            "adminImg" : "/Images/Jennifer-Soft.jpg",
+            "name" : "Jennifer Soft",
+            "jobTitle" : "Founder and CEO",
+            "descriptionJob" : "Vivamus cursus leo nec sem feugiat sagittis. Duis ut feugiat odio, sit amet accumsan odio."
+        },
+        {
+            "id" : 2,
+            "adminImg" : "/Images/Daisy-Walker.jpg",
+            "name" : "Daisy Walker",
+            "jobTitle" : "Executive Chef",
+            "descriptionJob" : "Praesent non vulputate elit. Orci varius natoque et magnis dis parturient, nascetur ridiculus mus."
+        },
+        {
+            "id" : 3,
+            "adminImg" : "/Images/Florence-Nelson.jpg",
+            "name" : "Florence Nelson",
+            "jobTitle" : "Kitchen Manager",
+            "descriptionJob" : "Aenean sapien sem, ultricies sed vulputate et, auctor vel mauris. Integer sit amet diam eget est facilisis lacinia vitae."
+        },
+        {
+            "id" : 4,
+            "adminImg" : "/Images/Valentine-Martin.jpg",
+            "name" : "Valentine Martin",
+            "jobTitle" : "Culinary Director",
+            "descriptionJob" : "Praesent non vulputate elit. Orci varius natoque penatibus et magnis montes, nascetur ridiculus mus."
+        }
+    ]
+}
